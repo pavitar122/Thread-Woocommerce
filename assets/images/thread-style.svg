@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="100%" stop-color="#fde68a"/>
+    </linearGradient>
+    <linearGradient id="shape1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg2)"/>
+  <!-- abstract figure / garment silhouette -->
+  <g transform="translate(400 500)">
+    <ellipse cx="0" cy="-180" rx="90" ry="110" fill="#92400e" opacity="0.9"/>
+    <path d="M -180 -100 Q -220 0 -160 200 L -80 400 L 80 400 L 160 200 Q 220 0 180 -100 L 100 -120 Q 60 -80 0 -80 Q -60 -80 -100 -120 Z" fill="url(#shape1)"/>
+    <ellipse cx="-100" cy="-30" rx="30" ry="50" fill="#92400e" opacity="0.4"/>
+  </g>
+  <circle cx="120" cy="160" r="40" fill="#fff" opacity="0.5"/>
+  <circle cx="700" cy="850" r="80" fill="#fff" opacity="0.4"/>
+  <circle cx="650" cy="180" r="20" fill="#92400e" opacity="0.3"/>
+</svg>
