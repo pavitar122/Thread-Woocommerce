@@ -1,0 +1,170 @@
+{
+    "content": [
+        {
+            "id": "a845fc1",
+            "elType": "container",
+            "settings": {
+                "content_width": "full",
+                "css_classes": "th-foot",
+                "background_background": "classic",
+                "background_color": "#4b0b18"
+            },
+            "elements": [
+                {
+                    "id": "e1e3e4d",
+                    "elType": "container",
+                    "settings": {
+                        "content_width": "full",
+                        "flex_direction": "row",
+                        "flex_direction_mobile": "column",
+                        "css_classes": "th-row th-foot0"
+                    },
+                    "elements": [
+                        {
+                            "id": "00b692c",
+                            "elType": "container",
+                            "settings": {
+                                "content_width": "full",
+                                "width": {
+                                    "unit": "%",
+                                    "size": 46
+                                },
+                                "width_mobile": {
+                                    "unit": "%",
+                                    "size": 100
+                                },
+                                "width_tablet": {
+                                    "unit": "%",
+                                    "size": 100
+                                },
+                                "css_classes": "th-foot1"
+                            },
+                            "elements": [
+                                {
+                                    "id": "c096de2",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "title": "New pieces, every week.",
+                                        "header_size": "h2",
+                                        "_css_classes": "th-split"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "heading"
+                                },
+                                {
+                                    "id": "da3fd81",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "editor": "<p>Small drops, restocks of your favourites and the occasional limited run.</p>"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "text-editor"
+                                },
+                                {
+                                    "id": "c25cde3",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "text": "Shop new arrivals",
+                                        "link": {
+                                            "url": "http://thread.local/shop/",
+                                            "is_external": "",
+                                            "nofollow": ""
+                                        },
+                                        "_css_classes": "btn-inv"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "button"
+                                }
+                            ],
+                            "isInner": true
+                        },
+                        {
+                            "id": "1a16728",
+                            "elType": "container",
+                            "settings": {
+                                "content_width": "full",
+                                "width": {
+                                    "unit": "%",
+                                    "size": 48
+                                },
+                                "width_mobile": {
+                                    "unit": "%",
+                                    "size": 100
+                                },
+                                "width_tablet": {
+                                    "unit": "%",
+                                    "size": 100
+                                },
+                                "css_classes": "th-foot2"
+                            },
+                            "elements": [
+                                {
+                                    "id": "2e5d9df",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "title": "Shop",
+                                        "source": "cats"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "thread-links"
+                                },
+                                {
+                                    "id": "bbf2134",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "title": "Thread",
+                                        "source": "menu",
+                                        "menu": "40"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "thread-links"
+                                },
+                                {
+                                    "id": "356e0af",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "title": "Help",
+                                        "source": "menu",
+                                        "menu": "41"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "thread-links"
+                                }
+                            ],
+                            "isInner": true
+                        }
+                    ],
+                    "isInner": true
+                },
+                {
+                    "id": "47dc51b",
+                    "elType": "widget",
+                    "settings": {
+                        "part": "word",
+                        "draw": "yes",
+                        "_css_classes": "ft-word"
+                    },
+                    "elements": [],
+                    "widgetType": "thread-logo"
+                },
+                {
+                    "id": "e10a19e",
+                    "elType": "widget",
+                    "settings": {
+                        "editor": "<p>Copyright © [hfe_current_year] Thread. All rights reserved.</p>",
+                        "_css_classes": "th-legal"
+                    },
+                    "elements": [],
+                    "widgetType": "text-editor"
+                }
+            ],
+            "isInner": false
+        }
+    ],
+    "page_settings": {
+        "hide_title": "yes"
+    },
+    "version": "0.4",
+    "title": "Thread footer",
+    "type": "page"
+}

@@ -191,7 +191,8 @@ add_action( 'wp_enqueue_scripts', function () {
 	$uri = get_stylesheet_directory_uri();
 	wp_enqueue_script( 'wc-cart-fragments' );
 	wp_enqueue_script( 'wc-add-to-cart' );
-	wp_enqueue_style( 'thread-cart', $uri . '/assets/css/cart.css', [ 'thread-shop' ], $v );
+	wp_enqueue_style( 'thread-cart', $uri . '/assets/css/cart.css', [ 'thread' ], $v );
+	if ( is_checkout() ) { wp_enqueue_style( 'thread-checkout', $uri . '/assets/css/checkout.css', [ 'thread' ], $v ); }
 	wp_enqueue_script( 'thread-cart', $uri . '/assets/js/cart.js', [ 'jquery', 'wc-cart-fragments', 'wc-add-to-cart' ], $v, true );
 	wp_localize_script( 'thread-cart', 'threadCart', [
 		'ajax'     => WC_AJAX::get_endpoint( '%%endpoint%%' ),
@@ -275,3 +276,9 @@ add_filter( 'woocommerce_package_rates', function ( $rates ) {
 	}
 	return $rates;
 }, 100 );
+
+/** Checkout: a small photo beside each piece in the order summary. */
+add_filter( 'woocommerce_cart_item_name', function ( $name, $item ) {
+	if ( ! is_checkout() || empty( $item['data'] ) ) { return $name; }
+	return '<span class="co-i">' . $item['data']->get_image( 'woocommerce_thumbnail', [ 'alt' => '' ] ) . '<span>' . $name . '</span></span>';
+}, 20, 2 );

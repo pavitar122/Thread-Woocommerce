@@ -1,0 +1,16 @@
+# Never publish databases, backups, settings with passwords, or logs
+*.sql
+*.sql.gz
+*.wpress
+*.zip
+*.log
+wp-config*.php
+.env*
+
+# Made by the computer or the editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+node_modules/

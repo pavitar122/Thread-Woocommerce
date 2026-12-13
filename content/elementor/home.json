@@ -1,0 +1,530 @@
+{
+    "content": [
+        {
+            "id": "0fc1132",
+            "elType": "container",
+            "settings": {
+                "content_width": "full",
+                "css_classes": "th-sewn"
+            },
+            "elements": [
+                {
+                    "id": "4d50bb0",
+                    "elType": "widget",
+                    "settings": {
+                        "pic": {
+                            "id": 211,
+                            "url": "http://thread.local/wp-content/uploads/2026/12/thread-s-hero-trench.jpg"
+                        },
+                        "pic2": {
+                            "id": 400,
+                            "url": "http://thread.local/wp-content/uploads/2026/12/thread-s-knit-stack.jpg"
+                        }
+                    },
+                    "elements": [],
+                    "widgetType": "thread-hero"
+                },
+                {
+                    "id": "f79c8bc",
+                    "elType": "container",
+                    "settings": {
+                        "content_width": "full",
+                        "css_classes": "th-strip"
+                    },
+                    "elements": [
+                        {
+                            "id": "1b5861d",
+                            "elType": "widget",
+                            "settings": {
+                                "look": "strip"
+                            },
+                            "elements": [],
+                            "widgetType": "thread-notes"
+                        }
+                    ],
+                    "isInner": true
+                },
+                {
+                    "id": "210fadc",
+                    "elType": "container",
+                    "settings": {
+                        "content_width": "full",
+                        "css_classes": "th-sec"
+                    },
+                    "elements": [
+                        {
+                            "id": "f7e28bd",
+                            "elType": "container",
+                            "settings": {
+                                "content_width": "full",
+                                "flex_direction": "row",
+                                "flex_direction_mobile": "column",
+                                "css_classes": "th-row th-line"
+                            },
+                            "elements": [
+                                {
+                                    "id": "d483555",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "title": "Find your everyday uniform.",
+                                        "header_size": "h2",
+                                        "_css_classes": "th-split"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "heading"
+                                },
+                                {
+                                    "id": "3d04d97",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "text": "Shop everything",
+                                        "link": {
+                                            "url": "http://thread.local/shop/",
+                                            "is_external": "",
+                                            "nofollow": ""
+                                        },
+                                        "_css_classes": "th-lnk"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "button"
+                                }
+                            ],
+                            "isInner": true
+                        },
+                        {
+                            "id": "e33bbd3",
+                            "elType": "widget",
+                            "settings": {
+                                "show": "cats"
+                            },
+                            "elements": [],
+                            "widgetType": "thread-line"
+                        }
+                    ],
+                    "isInner": true
+                },
+                {
+                    "id": "d88a73b",
+                    "elType": "container",
+                    "settings": {
+                        "content_width": "full",
+                        "css_classes": "th-sec th-edit"
+                    },
+                    "elements": [
+                        {
+                            "id": "b691a86",
+                            "elType": "container",
+                            "settings": {
+                                "content_width": "full",
+                                "flex_direction": "row",
+                                "flex_direction_mobile": "column",
+                                "css_classes": "th-row th-line"
+                            },
+                            "elements": [
+                                {
+                                    "id": "def1d5d",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "title": "The current edit",
+                                        "header_size": "h2",
+                                        "_css_classes": "th-split"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "heading"
+                                },
+                                {
+                                    "id": "47a78b3",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "text": "Shop all pieces",
+                                        "link": {
+                                            "url": "http://thread.local/shop/",
+                                            "is_external": "",
+                                            "nofollow": ""
+                                        },
+                                        "_css_classes": "th-lnk"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "button"
+                                }
+                            ],
+                            "isInner": true
+                        },
+                        {
+                            "id": "90460db",
+                            "elType": "widget",
+                            "settings": {
+                                "source": "picks",
+                                "limit": 8
+                            },
+                            "elements": [],
+                            "widgetType": "thread-products"
+                        }
+                    ],
+                    "isInner": true
+                },
+                {
+                    "id": "35f3fa9",
+                    "elType": "container",
+                    "settings": {
+                        "content_width": "full",
+                        "css_classes": "th-why"
+                    },
+                    "elements": [
+                        {
+                            "id": "ec744d7",
+                            "elType": "container",
+                            "settings": {
+                                "content_width": "full",
+                                "flex_direction": "row",
+                                "flex_direction_mobile": "column",
+                                "css_classes": "th-row"
+                            },
+                            "elements": [
+                                {
+                                    "id": "ebd4ab0",
+                                    "elType": "container",
+                                    "settings": {
+                                        "content_width": "full",
+                                        "width": {
+                                            "unit": "%",
+                                            "size": 46
+                                        },
+                                        "width_mobile": {
+                                            "unit": "%",
+                                            "size": 100
+                                        },
+                                        "width_tablet": {
+                                            "unit": "%",
+                                            "size": 46
+                                        },
+                                        "css_classes": ""
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "3a60a64",
+                                            "elType": "widget",
+                                            "settings": {
+                                                "image": {
+                                                    "id": 399,
+                                                    "url": "http://thread.local/wp-content/uploads/2026/12/thread-s-sewing-hands.jpg"
+                                                },
+                                                "image_size": "full",
+                                                "_css_classes": "th-tall"
+                                            },
+                                            "elements": [],
+                                            "widgetType": "image"
+                                        }
+                                    ],
+                                    "isInner": true
+                                },
+                                {
+                                    "id": "437b024",
+                                    "elType": "container",
+                                    "settings": {
+                                        "content_width": "full",
+                                        "width": {
+                                            "unit": "%",
+                                            "size": 42
+                                        },
+                                        "width_mobile": {
+                                            "unit": "%",
+                                            "size": 100
+                                        },
+                                        "width_tablet": {
+                                            "unit": "%",
+                                            "size": 48
+                                        },
+                                        "css_classes": ""
+                                    },
+                                    "elements": [
+                                        {
+                                            "id": "7ff644d",
+                                            "elType": "widget",
+                                            "settings": {
+                                                "title": "Less, but better.",
+                                                "header_size": "h2",
+                                                "_css_classes": "th-split"
+                                            },
+                                            "elements": [],
+                                            "widgetType": "heading"
+                                        },
+                                        {
+                                            "id": "874a395",
+                                            "elType": "widget",
+                                            "settings": {
+                                                "title": "Considered design",
+                                                "header_size": "h3",
+                                                "_css_classes": "th-up"
+                                            },
+                                            "elements": [],
+                                            "widgetType": "heading"
+                                        },
+                                        {
+                                            "id": "9a1278d",
+                                            "elType": "widget",
+                                            "settings": {
+                                                "editor": "<p>Every piece is sketched, sampled and re-shaped until it earns its place. If we would not wear it for years, we do not make it.</p>",
+                                                "_css_classes": "th-up"
+                                            },
+                                            "elements": [],
+                                            "widgetType": "text-editor"
+                                        },
+                                        {
+                                            "id": "becdd32",
+                                            "elType": "widget",
+                                            "settings": {
+                                                "title": "Better materials",
+                                                "header_size": "h3",
+                                                "_css_classes": "th-up"
+                                            },
+                                            "elements": [],
+                                            "widgetType": "heading"
+                                        },
+                                        {
+                                            "id": "4641f1e",
+                                            "elType": "widget",
+                                            "settings": {
+                                                "editor": "<p>Organic cottons, recycled wools and low-impact dyes, chosen for how they feel on day one and how they age on day one thousand.</p>",
+                                                "_css_classes": "th-up"
+                                            },
+                                            "elements": [],
+                                            "widgetType": "text-editor"
+                                        },
+                                        {
+                                            "id": "52ba87f",
+                                            "elType": "widget",
+                                            "settings": {
+                                                "title": "Made to last",
+                                                "header_size": "h3",
+                                                "_css_classes": "th-up"
+                                            },
+                                            "elements": [],
+                                            "widgetType": "heading"
+                                        },
+                                        {
+                                            "id": "a9307b1",
+                                            "elType": "widget",
+                                            "settings": {
+                                                "editor": "<p>Reinforced seams, honest weights and small finishing details, sewn in small batches by partners we know by name.</p>",
+                                                "_css_classes": "th-up"
+                                            },
+                                            "elements": [],
+                                            "widgetType": "text-editor"
+                                        },
+                                        {
+                                            "id": "3288d59",
+                                            "elType": "widget",
+                                            "settings": {
+                                                "text": "Read our story",
+                                                "link": {
+                                                    "url": "http://thread.local/about/",
+                                                    "is_external": "",
+                                                    "nofollow": ""
+                                                },
+                                                "_css_classes": "th-lnk"
+                                            },
+                                            "elements": [],
+                                            "widgetType": "button"
+                                        }
+                                    ],
+                                    "isInner": true
+                                }
+                            ],
+                            "isInner": true
+                        }
+                    ],
+                    "isInner": true
+                }
+            ],
+            "isInner": false
+        },
+        {
+            "id": "940e8c8",
+            "elType": "container",
+            "settings": {
+                "content_width": "full",
+                "css_classes": "th-cloth has-small",
+                "background_background": "classic",
+                "background_color": "#cf1030"
+            },
+            "elements": [
+                {
+                    "id": "78976a3",
+                    "elType": "container",
+                    "settings": {
+                        "content_width": "full",
+                        "width": {
+                            "unit": "%",
+                            "size": 50
+                        },
+                        "width_mobile": {
+                            "unit": "%",
+                            "size": 100
+                        },
+                        "width_tablet": {
+                            "unit": "%",
+                            "size": 50
+                        },
+                        "css_classes": ""
+                    },
+                    "elements": [
+                        {
+                            "id": "2ae67bc",
+                            "elType": "widget",
+                            "settings": {
+                                "image": {
+                                    "id": 214,
+                                    "url": "http://thread.local/wp-content/uploads/2026/12/thread-s-thread-spools.jpg"
+                                },
+                                "image_size": "full",
+                                "_css_classes": "th-par"
+                            },
+                            "elements": [],
+                            "widgetType": "image"
+                        }
+                    ],
+                    "isInner": true
+                },
+                {
+                    "id": "e6e0ec5",
+                    "elType": "container",
+                    "settings": {
+                        "content_width": "full",
+                        "width": {
+                            "unit": "%",
+                            "size": 50
+                        },
+                        "width_mobile": {
+                            "unit": "%",
+                            "size": 100
+                        },
+                        "width_tablet": {
+                            "unit": "%",
+                            "size": 50
+                        },
+                        "css_classes": ""
+                    },
+                    "elements": [
+                        {
+                            "id": "9f99f28",
+                            "elType": "widget",
+                            "settings": {
+                                "title": "Autumn, considered.",
+                                "header_size": "h2",
+                                "_css_classes": "th-split"
+                            },
+                            "elements": [],
+                            "widgetType": "heading"
+                        },
+                        {
+                            "id": "288e874",
+                            "elType": "widget",
+                            "settings": {
+                                "editor": "<p>Pieces styled for real days, from Tuesday meetings to slow Sundays. See how the collection actually lives.</p>"
+                            },
+                            "elements": [],
+                            "widgetType": "text-editor"
+                        },
+                        {
+                            "id": "f4af42e",
+                            "elType": "widget",
+                            "settings": {
+                                "text": "Browse the collection",
+                                "link": {
+                                    "url": "http://thread.local/shop/",
+                                    "is_external": "",
+                                    "nofollow": ""
+                                },
+                                "_css_classes": "btn-inv"
+                            },
+                            "elements": [],
+                            "widgetType": "button"
+                        },
+                        {
+                            "id": "4ffa02a",
+                            "elType": "widget",
+                            "settings": {
+                                "image": {
+                                    "id": 212,
+                                    "url": "http://thread.local/wp-content/uploads/2026/12/thread-s-lookbook-coat.jpg"
+                                },
+                                "image_size": "full",
+                                "_css_classes": "th-small"
+                            },
+                            "elements": [],
+                            "widgetType": "image"
+                        }
+                    ],
+                    "isInner": true
+                }
+            ],
+            "isInner": false
+        },
+        {
+            "id": "791dde3",
+            "elType": "container",
+            "settings": {
+                "content_width": "full",
+                "css_classes": "th-sec"
+            },
+            "elements": [
+                {
+                    "id": "95a4a40",
+                    "elType": "container",
+                    "settings": {
+                        "content_width": "full",
+                        "flex_direction": "row",
+                        "flex_direction_mobile": "column",
+                        "css_classes": "th-row th-line"
+                    },
+                    "elements": [
+                        {
+                            "id": "2330160",
+                            "elType": "widget",
+                            "settings": {
+                                "title": "From the journal",
+                                "header_size": "h2",
+                                "_css_classes": "th-split"
+                            },
+                            "elements": [],
+                            "widgetType": "heading"
+                        },
+                        {
+                            "id": "e23a8f1",
+                            "elType": "widget",
+                            "settings": {
+                                "text": "All stories",
+                                "link": {
+                                    "url": "http://thread.local/journal/",
+                                    "is_external": "",
+                                    "nofollow": ""
+                                },
+                                "_css_classes": "th-lnk"
+                            },
+                            "elements": [],
+                            "widgetType": "button"
+                        }
+                    ],
+                    "isInner": true
+                },
+                {
+                    "id": "efdf330",
+                    "elType": "widget",
+                    "settings": {
+                        "limit": 3
+                    },
+                    "elements": [],
+                    "widgetType": "thread-posts"
+                }
+            ],
+            "isInner": false
+        }
+    ],
+    "page_settings": {
+        "hide_title": "yes"
+    },
+    "version": "0.4",
+    "title": "Home",
+    "type": "page"
+}

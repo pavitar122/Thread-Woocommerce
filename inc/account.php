@@ -96,7 +96,7 @@ function thread_account_photo_html() {
 add_action( 'wp_enqueue_scripts', function () {
 	if ( ! is_account_page() ) { return; }
 	$uri = get_stylesheet_directory_uri();
-	wp_enqueue_style( 'thread-account', $uri . '/assets/css/account.css', [ 'thread-shop' ], THREAD_ASSET_VERSION );
+	wp_enqueue_style( 'thread-account', $uri . '/assets/css/account.css', [ 'thread' ], THREAD_ASSET_VERSION );
 	wp_enqueue_script( 'thread-account', $uri . '/assets/js/account.js', [], THREAD_ASSET_VERSION, true );
 }, 25 );
 

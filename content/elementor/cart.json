@@ -1,0 +1,30 @@
+{
+    "content": [
+        {
+            "id": "2453f95",
+            "elType": "container",
+            "settings": {
+                "content_width": "full",
+                "css_classes": "th-page"
+            },
+            "elements": [
+                {
+                    "id": "93253d4",
+                    "elType": "widget",
+                    "settings": {
+                        "shortcode": "[woocommerce_cart]"
+                    },
+                    "elements": [],
+                    "widgetType": "shortcode"
+                }
+            ],
+            "isInner": false
+        }
+    ],
+    "page_settings": {
+        "hide_title": "yes"
+    },
+    "version": "0.4",
+    "title": "Cart",
+    "type": "page"
+}

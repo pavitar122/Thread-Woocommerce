@@ -1,0 +1,230 @@
+{
+    "content": [
+        {
+            "id": "1f443da",
+            "elType": "container",
+            "settings": {
+                "content_width": "full",
+                "css_classes": "th-ban"
+            },
+            "elements": [
+                {
+                    "id": "2c000da",
+                    "elType": "widget",
+                    "settings": {
+                        "title": "We’re here to help.",
+                        "header_size": "h1",
+                        "_css_classes": "th-split"
+                    },
+                    "elements": [],
+                    "widgetType": "heading"
+                },
+                {
+                    "id": "ecf227c",
+                    "elType": "widget",
+                    "settings": {
+                        "editor": "<p>Questions about fit, an order or our materials? We answer every message within one business day, Monday to Friday, 9am to 5pm.</p>"
+                    },
+                    "elements": [],
+                    "widgetType": "text-editor"
+                }
+            ],
+            "isInner": false
+        },
+        {
+            "id": "81a0ba1",
+            "elType": "container",
+            "settings": {
+                "content_width": "full",
+                "css_classes": "th-sec"
+            },
+            "elements": [
+                {
+                    "id": "e7dcf12",
+                    "elType": "container",
+                    "settings": {
+                        "content_width": "full",
+                        "flex_direction": "row",
+                        "flex_direction_mobile": "column",
+                        "css_classes": "th-row th-split2"
+                    },
+                    "elements": [
+                        {
+                            "id": "b79d4c6",
+                            "elType": "container",
+                            "settings": {
+                                "content_width": "full",
+                                "width": {
+                                    "unit": "%",
+                                    "size": 54
+                                },
+                                "width_mobile": {
+                                    "unit": "%",
+                                    "size": 100
+                                },
+                                "width_tablet": {
+                                    "unit": "%",
+                                    "size": 100
+                                },
+                                "css_classes": ""
+                            },
+                            "elements": [
+                                {
+                                    "id": "adb5118",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "title": "Write to us",
+                                        "header_size": "h2",
+                                        "_css_classes": "th-split th-mid"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "heading"
+                                },
+                                {
+                                    "id": "7b476e1",
+                                    "elType": "widget",
+                                    "settings": [],
+                                    "elements": [],
+                                    "widgetType": "thread-contact"
+                                }
+                            ],
+                            "isInner": true
+                        },
+                        {
+                            "id": "1f95279",
+                            "elType": "container",
+                            "settings": {
+                                "content_width": "full",
+                                "width": {
+                                    "unit": "%",
+                                    "size": 40
+                                },
+                                "width_mobile": {
+                                    "unit": "%",
+                                    "size": 100
+                                },
+                                "width_tablet": {
+                                    "unit": "%",
+                                    "size": 100
+                                },
+                                "css_classes": ""
+                            },
+                            "elements": [
+                                {
+                                    "id": "1feae3a",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "title": "Quick answers",
+                                        "header_size": "h2",
+                                        "_css_classes": "th-split th-mid"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "heading"
+                                },
+                                {
+                                    "id": "efcdb5d",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "tabs": [
+                                            {
+                                                "_id": "50ac6d0",
+                                                "tab_title": "When will my order arrive?",
+                                                "tab_content": "<p>Standard delivery takes 3 to 5 business days. Express delivery arrives in 1 to 2 business days. You will receive a tracking link as soon as your order ships.</p>"
+                                            },
+                                            {
+                                                "_id": "6595941",
+                                                "tab_title": "How do returns work?",
+                                                "tab_content": "<p>You have 30 days from delivery to return unworn items. Sign in to your account, choose the order and follow the steps.</p>"
+                                            },
+                                            {
+                                                "_id": "ed64ace",
+                                                "tab_title": "How do I find my size?",
+                                                "tab_content": "<p>Our size guide explains how to measure yourself. If you are between sizes, size down for a closer fit or up for more room.</p>"
+                                            },
+                                            {
+                                                "_id": "9259717",
+                                                "tab_title": "Not sure what to choose?",
+                                                "tab_content": "<p>Tell us your height, usual size and what you are looking for. We will reply with personal recommendations.</p>"
+                                            }
+                                        ],
+                                        "selected_icon": {
+                                            "value": "fas fa-plus",
+                                            "library": "fa-solid"
+                                        },
+                                        "selected_active_icon": {
+                                            "value": "fas fa-minus",
+                                            "library": "fa-solid"
+                                        },
+                                        "title_html_tag": "h3"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "accordion"
+                                }
+                            ],
+                            "isInner": true
+                        }
+                    ],
+                    "isInner": true
+                }
+            ],
+            "isInner": false
+        },
+        {
+            "id": "4a687a0",
+            "elType": "container",
+            "settings": {
+                "content_width": "full",
+                "css_classes": "th-sec"
+            },
+            "elements": [
+                {
+                    "id": "b4f954b",
+                    "elType": "widget",
+                    "settings": {
+                        "notes": [
+                            {
+                                "_id": "b390458",
+                                "icon": "box",
+                                "title": "Track an order",
+                                "text": "Sign in to check its status or start a return.",
+                                "btn": "My account",
+                                "link": {
+                                    "url": "http://thread.local/my-account/"
+                                }
+                            },
+                            {
+                                "_id": "3f90c3c",
+                                "icon": "help",
+                                "title": "Help centre",
+                                "text": "Sizing, shipping, returns and product care.",
+                                "btn": "Help & FAQ",
+                                "link": {
+                                    "url": "http://thread.local/help/"
+                                }
+                            },
+                            {
+                                "_id": "c4c8963",
+                                "icon": "tape",
+                                "title": "Find your size",
+                                "text": "How to measure, and the full size chart.",
+                                "btn": "Size guide",
+                                "link": {
+                                    "url": "http://thread.local/size-guide/"
+                                }
+                            }
+                        ]
+                    },
+                    "elements": [],
+                    "widgetType": "thread-notes"
+                }
+            ],
+            "isInner": false
+        }
+    ],
+    "page_settings": {
+        "hide_title": "yes"
+    },
+    "version": "0.4",
+    "title": "Contact",
+    "type": "page"
+}

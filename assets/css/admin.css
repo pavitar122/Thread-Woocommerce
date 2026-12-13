@@ -1,0 +1,56 @@
+/* Thread admin screens: Add a product, Logo, the "Thread look" box */
+.tha{max-width:1240px}
+.tha h1{font-size:28px;font-weight:700}
+.tha-lead{font-size:15px;max-width:44em}
+.tha-logos{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;margin-top:20px}
+.tha-logos article{background:#fff;border:1px solid #dcdcde;border-radius:8px;padding:14px 14px 18px}
+.tha-logos .on{border-color:#cf1030;box-shadow:0 0 0 2px #cf1030}
+.tha-l{height:130px;display:grid;place-items:center;color:#111}
+.tha-l svg{width:76%;height:56px}
+.tha-d{display:grid;grid-template-columns:84px 1fr;gap:8px}
+.tha-d span{height:84px;border-radius:10px;display:grid;place-items:center;background:#f3f2ef}
+.tha-d .y{background:#4b0b18;--thread:#ff5f76;color:#fbe9e6}
+.tha-d .mark{width:54px;height:54px}
+.tha-d .logo{width:70%;height:34px}
+.tha-logos h2{margin:16px 0 4px;font-size:17px}
+.tha-logos p{margin:0 0 14px;min-height:3em;color:#50575e}
+.tha-now{color:#cf1030;line-height:30px}
+
+.tha-form{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:20px;align-items:start;margin-top:18px}
+.tha-main section,.tha-side,.tha-help{background:#fff;border:1px solid #dcdcde;border-radius:8px;padding:20px 24px;margin-bottom:16px}
+.tha-form h2,.tha-help h2{margin:0 0 12px;font-size:18px}
+.tha-form h3{margin:0 0 8px;font-size:14px}
+.tha-form p>label[for]{display:block;font-weight:600;margin-bottom:6px}
+.tha-form em{font-weight:400;color:#646970;font-style:normal}
+.tha-form input[type=text],.tha-form p>input[type=number],.tha-form textarea,.tha-form select{width:100%;max-width:none;min-height:42px;border-radius:8px;font-size:15px;padding:6px 12px}
+.tha-form input[type=color]{width:90px;height:42px;padding:3px;border-radius:8px;border:1px solid #8c8f94;background:#fff}
+.tha-2{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+.tha-2[hidden]{display:none}
+.tha-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.tha-media-p{display:flex;flex-wrap:wrap;gap:6px}
+.tha-media-p img{width:100%;height:auto;max-height:220px;object-fit:contain;background:#f3f2ef;border-radius:8px;margin-bottom:10px}
+.tha-media[data-many] .tha-media-p img{width:70px;height:88px;object-fit:cover}
+.tha-cols{display:flex;flex-wrap:wrap;gap:8px}
+.tha-cols label{position:relative}
+.tha-cols input{position:absolute;opacity:0}
+.tha-cols span{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 16px 0 12px;border:1px solid #c3c4c7;border-radius:30px;cursor:pointer}
+.tha-cols i,.tha-card i{width:20px;height:20px;border-radius:50%;box-shadow:inset 0 0 0 1px rgb(0 0 0/.2)}
+.tha-cols :checked+span{border-color:#cf1030;box-shadow:0 0 0 1px #cf1030;background:#f9e6e3}
+.tha-cols :focus-visible+span{outline:2px solid #cf1030;outline-offset:2px}
+.tha-size{border-collapse:collapse;margin-bottom:12px}
+.tha-size td{padding:5px 24px 5px 0}
+.tha-size input[type=number]{width:84px}
+
+.tha-side{position:sticky;top:46px}
+.tha-card{margin-bottom:16px}
+.tha-ph{aspect-ratio:4/5;border-radius:3px;background:#f9e6e3;overflow:hidden;display:grid;place-items:center;color:#8c0d20;margin-bottom:12px}
+.tha-ph img{width:100%;height:100%;object-fit:cover}
+.tha-card b{font-size:16px}
+.tha-card p{margin:4px 0}
+.tha-card s{color:#646970}
+.tha-card .c{display:flex;gap:7px;align-items:center;color:#646970}
+.tha-card i{width:13px;height:13px}
+.tha-side .button-hero{width:100%;margin:6px 0 10px}
+.tha-help li{margin:9px 0;max-width:74em;font-size:14px}
+#thread-look .tha-media-p img{max-height:180px}
+@media(max-width:960px){.tha-form,.tha-2,.tha-3{grid-template-columns:1fr}.tha-side{position:static}}

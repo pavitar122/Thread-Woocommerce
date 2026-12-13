@@ -1,0 +1,41 @@
+{
+    "content": [
+        {
+            "id": "470537d",
+            "elType": "container",
+            "settings": {
+                "content_width": "full",
+                "css_classes": "th-page"
+            },
+            "elements": [
+                {
+                    "id": "5fe696d",
+                    "elType": "widget",
+                    "settings": {
+                        "title": "One last step.",
+                        "header_size": "h1",
+                        "_css_classes": "th-split th-mid"
+                    },
+                    "elements": [],
+                    "widgetType": "heading"
+                },
+                {
+                    "id": "fb7da07",
+                    "elType": "widget",
+                    "settings": {
+                        "shortcode": "[woocommerce_checkout]"
+                    },
+                    "elements": [],
+                    "widgetType": "shortcode"
+                }
+            ],
+            "isInner": false
+        }
+    ],
+    "page_settings": {
+        "hide_title": "yes"
+    },
+    "version": "0.4",
+    "title": "Checkout",
+    "type": "page"
+}

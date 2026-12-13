@@ -1,0 +1,389 @@
+{
+    "content": [
+        {
+            "id": "cca75e7",
+            "elType": "container",
+            "settings": {
+                "content_width": "full",
+                "css_classes": "th-ban"
+            },
+            "elements": [
+                {
+                    "id": "fa077c8",
+                    "elType": "widget",
+                    "settings": {
+                        "title": "How can we help?",
+                        "header_size": "h1",
+                        "_css_classes": "th-split"
+                    },
+                    "elements": [],
+                    "widgetType": "heading"
+                },
+                {
+                    "id": "6666226",
+                    "elType": "widget",
+                    "settings": {
+                        "editor": "<p>Find quick answers below, or write to us and we will reply within one business day.</p>"
+                    },
+                    "elements": [],
+                    "widgetType": "text-editor"
+                }
+            ],
+            "isInner": false
+        },
+        {
+            "id": "adaf5bd",
+            "elType": "container",
+            "settings": {
+                "content_width": "full",
+                "css_classes": "th-sec"
+            },
+            "elements": [
+                {
+                    "id": "a59142c",
+                    "elType": "container",
+                    "settings": {
+                        "content_width": "full",
+                        "flex_direction": "row",
+                        "flex_direction_mobile": "column",
+                        "css_classes": "th-row th-split2"
+                    },
+                    "elements": [
+                        {
+                            "id": "ce9aa79",
+                            "elType": "container",
+                            "settings": {
+                                "content_width": "full",
+                                "width": {
+                                    "unit": "%",
+                                    "size": 48
+                                },
+                                "width_mobile": {
+                                    "unit": "%",
+                                    "size": 100
+                                },
+                                "width_tablet": {
+                                    "unit": "%",
+                                    "size": 100
+                                },
+                                "css_classes": ""
+                            },
+                            "elements": [
+                                {
+                                    "id": "3b87229",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "title": "Orders and payment",
+                                        "header_size": "h2",
+                                        "_css_classes": "th-split th-mid"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "heading"
+                                },
+                                {
+                                    "id": "2eb5147",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "tabs": [
+                                            {
+                                                "_id": "669abb8",
+                                                "tab_title": "Which payment methods do you accept?",
+                                                "tab_content": "<p>The methods available to you are shown at checkout. All payments are processed securely and encrypted.</p>"
+                                            },
+                                            {
+                                                "_id": "936d844",
+                                                "tab_title": "Can I change or cancel my order?",
+                                                "tab_content": "<p>Orders can be changed or cancelled within one hour of purchase. Contact us as soon as possible and we will do our best to help.</p>"
+                                            },
+                                            {
+                                                "_id": "6d8e1a4",
+                                                "tab_title": "Do I need an account to order?",
+                                                "tab_content": "<p>No, you can check out as a guest. An account lets you track orders, save addresses and start returns in a few clicks.</p>"
+                                            }
+                                        ],
+                                        "selected_icon": {
+                                            "value": "fas fa-plus",
+                                            "library": "fa-solid"
+                                        },
+                                        "selected_active_icon": {
+                                            "value": "fas fa-minus",
+                                            "library": "fa-solid"
+                                        },
+                                        "title_html_tag": "h3"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "accordion"
+                                }
+                            ],
+                            "isInner": true
+                        },
+                        {
+                            "id": "0bb2875",
+                            "elType": "container",
+                            "settings": {
+                                "content_width": "full",
+                                "width": {
+                                    "unit": "%",
+                                    "size": 48
+                                },
+                                "width_mobile": {
+                                    "unit": "%",
+                                    "size": 100
+                                },
+                                "width_tablet": {
+                                    "unit": "%",
+                                    "size": 100
+                                },
+                                "css_classes": ""
+                            },
+                            "elements": [
+                                {
+                                    "id": "cbc6ea6",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "title": "Shipping",
+                                        "header_size": "h2",
+                                        "_css_classes": "th-split th-mid"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "heading"
+                                },
+                                {
+                                    "id": "794f874",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "tabs": [
+                                            {
+                                                "_id": "bc985d2",
+                                                "tab_title": "How much does shipping cost?",
+                                                "tab_content": "<p>Standard shipping is free on orders over ₹1,999 and ₹99 otherwise. Express delivery is ₹199.</p>"
+                                            },
+                                            {
+                                                "_id": "d8dbf6c",
+                                                "tab_title": "How long does delivery take?",
+                                                "tab_content": "<p>Standard delivery takes 3 to 5 business days; express takes 1 to 2 business days.</p>"
+                                            },
+                                            {
+                                                "_id": "731eefa",
+                                                "tab_title": "How do I track my order?",
+                                                "tab_content": "<p>You will receive an email with a tracking link when your order ships. You can also find it in your account.</p>"
+                                            }
+                                        ],
+                                        "selected_icon": {
+                                            "value": "fas fa-plus",
+                                            "library": "fa-solid"
+                                        },
+                                        "selected_active_icon": {
+                                            "value": "fas fa-minus",
+                                            "library": "fa-solid"
+                                        },
+                                        "title_html_tag": "h3"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "accordion"
+                                }
+                            ],
+                            "isInner": true
+                        }
+                    ],
+                    "isInner": true
+                },
+                {
+                    "id": "f7f6a23",
+                    "elType": "container",
+                    "settings": {
+                        "content_width": "full",
+                        "flex_direction": "row",
+                        "flex_direction_mobile": "column",
+                        "css_classes": "th-row th-split2"
+                    },
+                    "elements": [
+                        {
+                            "id": "c23edc3",
+                            "elType": "container",
+                            "settings": {
+                                "content_width": "full",
+                                "width": {
+                                    "unit": "%",
+                                    "size": 48
+                                },
+                                "width_mobile": {
+                                    "unit": "%",
+                                    "size": 100
+                                },
+                                "width_tablet": {
+                                    "unit": "%",
+                                    "size": 100
+                                },
+                                "css_classes": ""
+                            },
+                            "elements": [
+                                {
+                                    "id": "9d102d6",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "title": "Returns and exchanges",
+                                        "header_size": "h2",
+                                        "_css_classes": "th-split th-mid"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "heading"
+                                },
+                                {
+                                    "id": "95c1300",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "tabs": [
+                                            {
+                                                "_id": "bf323b3",
+                                                "tab_title": "What is your returns policy?",
+                                                "tab_content": "<p>Return unworn items with tags within 30 days of delivery for a full refund.</p>"
+                                            },
+                                            {
+                                                "_id": "699489e",
+                                                "tab_title": "How do I start a return?",
+                                                "tab_content": "<p>Sign in to your account, choose the order and select the items you would like to return.</p>"
+                                            },
+                                            {
+                                                "_id": "ec0638d",
+                                                "tab_title": "When will I get my refund?",
+                                                "tab_content": "<p>Refunds are issued to your original payment method within 5 business days of your return arriving with us.</p>"
+                                            }
+                                        ],
+                                        "selected_icon": {
+                                            "value": "fas fa-plus",
+                                            "library": "fa-solid"
+                                        },
+                                        "selected_active_icon": {
+                                            "value": "fas fa-minus",
+                                            "library": "fa-solid"
+                                        },
+                                        "title_html_tag": "h3"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "accordion"
+                                }
+                            ],
+                            "isInner": true
+                        },
+                        {
+                            "id": "aa19cfb",
+                            "elType": "container",
+                            "settings": {
+                                "content_width": "full",
+                                "width": {
+                                    "unit": "%",
+                                    "size": 48
+                                },
+                                "width_mobile": {
+                                    "unit": "%",
+                                    "size": 100
+                                },
+                                "width_tablet": {
+                                    "unit": "%",
+                                    "size": 100
+                                },
+                                "css_classes": ""
+                            },
+                            "elements": [
+                                {
+                                    "id": "88891ef",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "title": "Product care",
+                                        "header_size": "h2",
+                                        "_css_classes": "th-split th-mid"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "heading"
+                                },
+                                {
+                                    "id": "c120487",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "tabs": [
+                                            {
+                                                "_id": "2929a6d",
+                                                "tab_title": "How should I wash my Thread pieces?",
+                                                "tab_content": "<p>Wash cool, inside out, with similar colours. Dry flat for knitwear and line-dry everything else to keep shape and colour for longer.</p>"
+                                            },
+                                            {
+                                                "_id": "f2bf179",
+                                                "tab_title": "Do you offer alterations?",
+                                                "tab_content": "<p>Yes. Alterations are free on full-price pieces within 30 days of delivery.</p>"
+                                            },
+                                            {
+                                                "_id": "5018cff",
+                                                "tab_title": "Where are your clothes made?",
+                                                "tab_content": "<p>With a small group of long-term partner mills and workshops that share our standards for quality and fair working conditions.</p>"
+                                            }
+                                        ],
+                                        "selected_icon": {
+                                            "value": "fas fa-plus",
+                                            "library": "fa-solid"
+                                        },
+                                        "selected_active_icon": {
+                                            "value": "fas fa-minus",
+                                            "library": "fa-solid"
+                                        },
+                                        "title_html_tag": "h3"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "accordion"
+                                }
+                            ],
+                            "isInner": true
+                        }
+                    ],
+                    "isInner": true
+                }
+            ],
+            "isInner": false
+        },
+        {
+            "id": "e01ea26",
+            "elType": "container",
+            "settings": {
+                "content_width": "full",
+                "css_classes": "th-cta",
+                "background_background": "classic",
+                "background_color": "#f9e6e3"
+            },
+            "elements": [
+                {
+                    "id": "c26e974",
+                    "elType": "widget",
+                    "settings": {
+                        "title": "Talk to a real person.",
+                        "header_size": "h2",
+                        "_css_classes": "th-split"
+                    },
+                    "elements": [],
+                    "widgetType": "heading"
+                },
+                {
+                    "id": "0936a97",
+                    "elType": "widget",
+                    "settings": {
+                        "text": "Contact us",
+                        "link": {
+                            "url": "http://thread.local/contact/",
+                            "is_external": "",
+                            "nofollow": ""
+                        },
+                        "_css_classes": ""
+                    },
+                    "elements": [],
+                    "widgetType": "button"
+                }
+            ],
+            "isInner": false
+        }
+    ],
+    "page_settings": {
+        "hide_title": "yes"
+    },
+    "version": "0.4",
+    "title": "Help & FAQ",
+    "type": "page"
+}

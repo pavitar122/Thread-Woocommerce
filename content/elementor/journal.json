@@ -1,0 +1,101 @@
+{
+    "content": [
+        {
+            "id": "6e8618b",
+            "elType": "container",
+            "settings": {
+                "content_width": "full",
+                "css_classes": "th-ban"
+            },
+            "elements": [
+                {
+                    "id": "83152ef",
+                    "elType": "widget",
+                    "settings": {
+                        "title": "Stories, guides and the making of.",
+                        "header_size": "h1",
+                        "_css_classes": "th-split"
+                    },
+                    "elements": [],
+                    "widgetType": "heading"
+                },
+                {
+                    "id": "e2dd280",
+                    "elType": "widget",
+                    "settings": {
+                        "editor": "<p>Behind the scenes from the studio, styling ideas and notes on the materials we choose.</p>"
+                    },
+                    "elements": [],
+                    "widgetType": "text-editor"
+                }
+            ],
+            "isInner": false
+        },
+        {
+            "id": "d2975b3",
+            "elType": "container",
+            "settings": {
+                "content_width": "full",
+                "css_classes": "th-sec"
+            },
+            "elements": [
+                {
+                    "id": "68d69c4",
+                    "elType": "widget",
+                    "settings": {
+                        "limit": 13,
+                        "big": "yes"
+                    },
+                    "elements": [],
+                    "widgetType": "thread-posts"
+                }
+            ],
+            "isInner": false
+        },
+        {
+            "id": "ccafdd5",
+            "elType": "container",
+            "settings": {
+                "content_width": "full",
+                "css_classes": "th-cta",
+                "background_background": "classic",
+                "background_color": "#f9e6e3"
+            },
+            "elements": [
+                {
+                    "id": "b680e70",
+                    "elType": "widget",
+                    "settings": {
+                        "title": "See the pieces behind the stories.",
+                        "header_size": "h2",
+                        "_css_classes": "th-split"
+                    },
+                    "elements": [],
+                    "widgetType": "heading"
+                },
+                {
+                    "id": "3d10115",
+                    "elType": "widget",
+                    "settings": {
+                        "text": "Shop the collection",
+                        "link": {
+                            "url": "http://thread.local/shop/",
+                            "is_external": "",
+                            "nofollow": ""
+                        },
+                        "_css_classes": ""
+                    },
+                    "elements": [],
+                    "widgetType": "button"
+                }
+            ],
+            "isInner": false
+        }
+    ],
+    "page_settings": {
+        "hide_title": "yes"
+    },
+    "version": "0.4",
+    "title": "Journal",
+    "type": "page"
+}

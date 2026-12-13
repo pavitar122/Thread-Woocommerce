@@ -1,0 +1,159 @@
+{
+    "content": [
+        {
+            "id": "daee8ea",
+            "elType": "container",
+            "settings": {
+                "content_width": "full",
+                "css_classes": "th-ban"
+            },
+            "elements": [
+                {
+                    "id": "315f1d5",
+                    "elType": "widget",
+                    "settings": {
+                        "title": "Find your perfect fit.",
+                        "header_size": "h1",
+                        "_css_classes": "th-split"
+                    },
+                    "elements": [],
+                    "widgetType": "heading"
+                },
+                {
+                    "id": "7a6e86f",
+                    "elType": "widget",
+                    "settings": {
+                        "editor": "<p>Our pieces have an easy, relaxed fit. If you are between sizes, size down for a closer fit or up for more room.</p>"
+                    },
+                    "elements": [],
+                    "widgetType": "text-editor"
+                }
+            ],
+            "isInner": false
+        },
+        {
+            "id": "8a83fc6",
+            "elType": "container",
+            "settings": {
+                "content_width": "full",
+                "css_classes": "th-sec"
+            },
+            "elements": [
+                {
+                    "id": "f3db856",
+                    "elType": "widget",
+                    "settings": {
+                        "notes": [
+                            {
+                                "_id": "7a68dcf",
+                                "icon": "tape",
+                                "title": "Chest",
+                                "text": "Measure around the fullest part of your chest, keeping the tape horizontal."
+                            },
+                            {
+                                "_id": "5b32c50",
+                                "icon": "tape",
+                                "title": "Waist",
+                                "text": "Measure around your natural waistline, the narrowest part of your torso."
+                            },
+                            {
+                                "_id": "ba4c2bd",
+                                "icon": "tape",
+                                "title": "Hips",
+                                "text": "Stand with feet together and measure around the fullest part of your hips."
+                            }
+                        ]
+                    },
+                    "elements": [],
+                    "widgetType": "thread-notes"
+                }
+            ],
+            "isInner": false
+        },
+        {
+            "id": "257acfb",
+            "elType": "container",
+            "settings": {
+                "content_width": "full",
+                "css_classes": "th-sec"
+            },
+            "elements": [
+                {
+                    "id": "6b3a552",
+                    "elType": "widget",
+                    "settings": {
+                        "title": "Size chart, in centimetres",
+                        "header_size": "h2",
+                        "_css_classes": "th-split th-mid"
+                    },
+                    "elements": [],
+                    "widgetType": "heading"
+                },
+                {
+                    "id": "6cc3fac",
+                    "elType": "widget",
+                    "settings": {
+                        "editor": "<table class=\"thread-table\"><thead><tr><th>Size</th><th>Chest</th><th>Waist</th><th>Hips</th></tr></thead><tbody><tr><td>XXS</td><td>76–80</td><td>60–64</td><td>84–88</td></tr><tr><td>XS</td><td>80–84</td><td>64–68</td><td>88–92</td></tr><tr><td>S</td><td>84–90</td><td>68–74</td><td>92–98</td></tr><tr><td>M</td><td>90–96</td><td>74–80</td><td>98–104</td></tr><tr><td>L</td><td>96–104</td><td>80–88</td><td>104–112</td></tr><tr><td>XL</td><td>104–112</td><td>88–96</td><td>112–120</td></tr><tr><td>2XL</td><td>112–120</td><td>96–104</td><td>120–128</td></tr><tr><td>3XL</td><td>120–128</td><td>104–112</td><td>128–136</td></tr><tr><td>4XL</td><td>128–136</td><td>112–120</td><td>136–144</td></tr></tbody></table>"
+                    },
+                    "elements": [],
+                    "widgetType": "text-editor"
+                }
+            ],
+            "isInner": false
+        },
+        {
+            "id": "948aaee",
+            "elType": "container",
+            "settings": {
+                "content_width": "full",
+                "css_classes": "th-cta",
+                "background_background": "classic",
+                "background_color": "#f9e6e3"
+            },
+            "elements": [
+                {
+                    "id": "c8665f8",
+                    "elType": "widget",
+                    "settings": {
+                        "title": "Still unsure about fit?",
+                        "header_size": "h2",
+                        "_css_classes": "th-split"
+                    },
+                    "elements": [],
+                    "widgetType": "heading"
+                },
+                {
+                    "id": "dca66ad",
+                    "elType": "widget",
+                    "settings": {
+                        "editor": "<p>Tell us your height and usual size. We will recommend the right fit for each piece.</p>"
+                    },
+                    "elements": [],
+                    "widgetType": "text-editor"
+                },
+                {
+                    "id": "7c213ac",
+                    "elType": "widget",
+                    "settings": {
+                        "text": "Ask our team",
+                        "link": {
+                            "url": "http://thread.local/contact/",
+                            "is_external": "",
+                            "nofollow": ""
+                        },
+                        "_css_classes": ""
+                    },
+                    "elements": [],
+                    "widgetType": "button"
+                }
+            ],
+            "isInner": false
+        }
+    ],
+    "page_settings": {
+        "hide_title": "yes"
+    },
+    "version": "0.4",
+    "title": "Size guide",
+    "type": "page"
+}

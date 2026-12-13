@@ -1,0 +1,30 @@
+{
+    "content": [
+        {
+            "id": "c6ca5f8",
+            "elType": "container",
+            "settings": {
+                "content_width": "full",
+                "css_classes": "th-page"
+            },
+            "elements": [
+                {
+                    "id": "1ef2c10",
+                    "elType": "widget",
+                    "settings": {
+                        "shortcode": "[woocommerce_my_account]"
+                    },
+                    "elements": [],
+                    "widgetType": "shortcode"
+                }
+            ],
+            "isInner": false
+        }
+    ],
+    "page_settings": {
+        "hide_title": "yes"
+    },
+    "version": "0.4",
+    "title": "My account",
+    "type": "page"
+}

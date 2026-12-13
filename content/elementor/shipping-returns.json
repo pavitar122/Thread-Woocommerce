@@ -1,0 +1,205 @@
+{
+    "content": [
+        {
+            "id": "710c03c",
+            "elType": "container",
+            "settings": {
+                "content_width": "full",
+                "css_classes": "th-ban"
+            },
+            "elements": [
+                {
+                    "id": "ab89db6",
+                    "elType": "widget",
+                    "settings": {
+                        "title": "Simple, fair and free over ₹1,999.",
+                        "header_size": "h1",
+                        "_css_classes": "th-split"
+                    },
+                    "elements": [],
+                    "widgetType": "heading"
+                },
+                {
+                    "id": "14f9862",
+                    "elType": "widget",
+                    "settings": {
+                        "editor": "<p>Everything you need to know about getting your order, and sending it back if it is not quite right.</p>"
+                    },
+                    "elements": [],
+                    "widgetType": "text-editor"
+                }
+            ],
+            "isInner": false
+        },
+        {
+            "id": "6065316",
+            "elType": "container",
+            "settings": {
+                "content_width": "full",
+                "css_classes": "th-sec"
+            },
+            "elements": [
+                {
+                    "id": "ff5da71",
+                    "elType": "widget",
+                    "settings": {
+                        "notes": [
+                            {
+                                "_id": "ede7b74",
+                                "icon": "truck",
+                                "title": "Free over ₹1,999",
+                                "text": "Standard delivery in 3 to 5 business days."
+                            },
+                            {
+                                "_id": "2bb321b",
+                                "icon": "back",
+                                "title": "30-day returns",
+                                "text": "Changed your mind? Send unworn items back within 30 days."
+                            },
+                            {
+                                "_id": "38581f0",
+                                "icon": "swap",
+                                "title": "Free exchanges",
+                                "text": "Swap for a different size or colour at no extra cost."
+                            }
+                        ]
+                    },
+                    "elements": [],
+                    "widgetType": "thread-notes"
+                }
+            ],
+            "isInner": false
+        },
+        {
+            "id": "cb2a7e0",
+            "elType": "container",
+            "settings": {
+                "content_width": "full",
+                "css_classes": "th-sec"
+            },
+            "elements": [
+                {
+                    "id": "8b3ddeb",
+                    "elType": "container",
+                    "settings": {
+                        "content_width": "full",
+                        "flex_direction": "row",
+                        "flex_direction_mobile": "column",
+                        "css_classes": "th-row th-split2"
+                    },
+                    "elements": [
+                        {
+                            "id": "2e25436",
+                            "elType": "container",
+                            "settings": {
+                                "content_width": "full",
+                                "width": {
+                                    "unit": "%",
+                                    "size": 52
+                                },
+                                "width_mobile": {
+                                    "unit": "%",
+                                    "size": 100
+                                },
+                                "width_tablet": {
+                                    "unit": "%",
+                                    "size": 100
+                                },
+                                "css_classes": ""
+                            },
+                            "elements": [
+                                {
+                                    "id": "e964c2a",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "title": "Shipping",
+                                        "header_size": "h2",
+                                        "_css_classes": "th-split th-mid"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "heading"
+                                },
+                                {
+                                    "id": "ff42ba4",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "editor": "<table class=\"thread-table\"><thead><tr><th>Service</th><th>Delivery time</th><th>Cost</th></tr></thead><tbody><tr><td>Standard</td><td>3 to 5 business days</td><td>Free over ₹1,999, otherwise ₹99</td></tr><tr><td>Express</td><td>1 to 2 business days</td><td>₹199</td></tr></tbody></table><p>Orders placed before 1pm on a business day ship the same day. You will receive a tracking link by email as soon as your parcel is on its way.</p>"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "text-editor"
+                                }
+                            ],
+                            "isInner": true
+                        },
+                        {
+                            "id": "c3dd7d6",
+                            "elType": "container",
+                            "settings": {
+                                "content_width": "full",
+                                "width": {
+                                    "unit": "%",
+                                    "size": 42
+                                },
+                                "width_mobile": {
+                                    "unit": "%",
+                                    "size": 100
+                                },
+                                "width_tablet": {
+                                    "unit": "%",
+                                    "size": 100
+                                },
+                                "css_classes": ""
+                            },
+                            "elements": [
+                                {
+                                    "id": "de38946",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "title": "Returns",
+                                        "header_size": "h2",
+                                        "_css_classes": "th-split th-mid"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "heading"
+                                },
+                                {
+                                    "id": "f6f6be9",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "editor": "<p>Items must be unworn, unwashed and have their original tags attached. Final-sale items cannot be returned.</p><ol class=\"th-steps\"><li>Sign in to your account and choose the order</li><li>Select the items and the reason for return</li><li>Print the label and drop off your parcel</li><li>Get your refund within 5 business days of arrival</li></ol>"
+                                    },
+                                    "elements": [],
+                                    "widgetType": "text-editor"
+                                },
+                                {
+                                    "id": "6a0c4c1",
+                                    "elType": "widget",
+                                    "settings": {
+                                        "text": "Start a return",
+                                        "link": {
+                                            "url": "http://thread.local/my-account/",
+                                            "is_external": "",
+                                            "nofollow": ""
+                                        },
+                                        "_css_classes": ""
+                                    },
+                                    "elements": [],
+                                    "widgetType": "button"
+                                }
+                            ],
+                            "isInner": true
+                        }
+                    ],
+                    "isInner": true
+                }
+            ],
+            "isInner": false
+        }
+    ],
+    "page_settings": {
+        "hide_title": "yes"
+    },
+    "version": "0.4",
+    "title": "Shipping & Returns",
+    "type": "page"
+}

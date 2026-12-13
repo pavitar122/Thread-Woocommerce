@@ -1,0 +1,28 @@
+{
+    "content": [
+        {
+            "id": "63f6ae7",
+            "elType": "container",
+            "settings": {
+                "content_width": "full",
+                "css_classes": "th-flat"
+            },
+            "elements": [
+                {
+                    "id": "0c2af5e",
+                    "elType": "widget",
+                    "settings": [],
+                    "elements": [],
+                    "widgetType": "thread-shop"
+                }
+            ],
+            "isInner": false
+        }
+    ],
+    "page_settings": {
+        "hide_title": "yes"
+    },
+    "version": "0.4",
+    "title": "Shop",
+    "type": "page"
+}

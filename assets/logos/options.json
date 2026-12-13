@@ -1,0 +1,60 @@
+{
+ "loose": {
+  "name": "Loose thread",
+  "idea": "Thin lowercase, and the crossbar of the t is a loose red thread.",
+  "end": [
+   0.015,
+   0.56
+  ]
+ },
+ "label": {
+  "name": "Sewn label",
+  "idea": "A red cloth label held on by running stitches, like the one inside a collar. It matches the buttons.",
+  "end": [
+   0.08,
+   1
+  ]
+ },
+ "needle": {
+  "name": "Needle",
+  "idea": "The last letter ends in a needle, and the red thread runs through its eye.",
+  "end": [
+   0.978,
+   0.576,
+   0.81,
+   -0.59
+  ]
+ },
+ "through": {
+  "name": "Through line",
+  "idea": "Thin capitals with no crossbars of their own. One red thread passes through and makes them all.",
+  "end": [
+   0.01,
+   0.65
+  ]
+ },
+ "button": {
+  "name": "Button",
+  "idea": "The round part of the a is a shirt button, sewn on with the red thread.",
+  "end": [
+   0.695,
+   0.9
+  ]
+ },
+ "spool": {
+  "name": "Spool",
+  "idea": "A reel of red thread stands in front, and its loose end runs under the word.",
+  "end": [
+   0.992,
+   0.93
+  ]
+ },
+ "oneline": {
+  "name": "One line",
+  "idea": "The word is handwritten in red thread, from the first letter to the loose end.",
+  "end": [
+   0.02,
+   0.84
+  ]
+ }
+}

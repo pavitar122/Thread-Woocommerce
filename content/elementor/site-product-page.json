@@ -1,0 +1,88 @@
+{
+    "content": [
+        {
+            "id": "c4cd2c8",
+            "elType": "container",
+            "settings": {
+                "content_width": "full",
+                "css_classes": "th-flat"
+            },
+            "elements": [
+                {
+                    "id": "479624b",
+                    "elType": "widget",
+                    "settings": [],
+                    "elements": [],
+                    "widgetType": "thread-product"
+                }
+            ],
+            "isInner": false
+        },
+        {
+            "id": "c2bc28c",
+            "elType": "container",
+            "settings": {
+                "content_width": "full",
+                "css_classes": "th-sec"
+            },
+            "elements": [
+                {
+                    "id": "791d846",
+                    "elType": "container",
+                    "settings": {
+                        "content_width": "full",
+                        "flex_direction": "row",
+                        "flex_direction_mobile": "column",
+                        "css_classes": "th-row th-line"
+                    },
+                    "elements": [
+                        {
+                            "id": "ebf50a6",
+                            "elType": "widget",
+                            "settings": {
+                                "title": "Wear it with",
+                                "header_size": "h2",
+                                "_css_classes": "th-split"
+                            },
+                            "elements": [],
+                            "widgetType": "heading"
+                        },
+                        {
+                            "id": "bde36d9",
+                            "elType": "widget",
+                            "settings": {
+                                "text": "Shop all",
+                                "link": {
+                                    "url": "http://thread.local/shop/",
+                                    "is_external": "",
+                                    "nofollow": ""
+                                },
+                                "_css_classes": "th-lnk"
+                            },
+                            "elements": [],
+                            "widgetType": "button"
+                        }
+                    ],
+                    "isInner": true
+                },
+                {
+                    "id": "a5a5b74",
+                    "elType": "widget",
+                    "settings": {
+                        "source": "related",
+                        "limit": 4
+                    },
+                    "elements": [],
+                    "widgetType": "thread-products"
+                }
+            ],
+            "isInner": false
+        }
+    ],
+    "page_settings": {
+        "hide_title": "yes"
+    },
+    "version": "0.4",
+    "title": "Product page",
+    "type": "page"
+}

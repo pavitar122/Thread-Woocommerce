@@ -1,0 +1,32 @@
+{
+    "content": [
+        {
+            "id": "359fcb3",
+            "elType": "container",
+            "settings": {
+                "content_width": "full",
+                "css_classes": "th-flat"
+            },
+            "elements": [
+                {
+                    "id": "34ccbe5",
+                    "elType": "widget",
+                    "settings": {
+                        "cats": 8,
+                        "menu": "40",
+                        "more": "41"
+                    },
+                    "elements": [],
+                    "widgetType": "thread-header"
+                }
+            ],
+            "isInner": false
+        }
+    ],
+    "page_settings": {
+        "hide_title": "yes"
+    },
+    "version": "0.4",
+    "title": "Thread header",
+    "type": "page"
+}

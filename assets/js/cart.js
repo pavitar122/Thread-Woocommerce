@@ -43,6 +43,18 @@
 		if (!cfg.isCart && !cfg.checkout) { openDrawer(); }
 	});
 
+	// WooCommerce asks for the current bag when a page opens. If something is added before that answer arrives, the answer is out of date:
+	// show what was just added again and ask once more.
+	var asked = 0, changed = 0, latest = null;
+	$(document).on('ajaxSend', function (e, xhr, o) { if (/get_refreshed_fragments/.test(o.url)) { asked = Date.now(); } });
+	$body.on('added_to_cart removed_from_cart', function (e, fragments) { changed = Date.now(); latest = fragments; });
+	$body.on('wc_fragments_refreshed', function () {
+		if (!latest || !asked || asked > changed) { return; }
+		$.each(latest, function (key, html) { $(key).replaceWith(html); });
+		asked = 0; latest = null;
+		$body.trigger('wc_fragment_refresh');
+	});
+
 	/* ---------- Drawer quantity / remove ---------- */
 	function setQty(key, qty, $scope) {
 		$scope.addClass('is-busy');
@@ -115,7 +127,8 @@
 		}).done(function (res) {
 			if (!res || res.error) {
 				// Let WooCommerce show its message (e.g. not enough stock).
-				window.location = (res && res.product_url) || window.location.href;
+				var to = (res && res.product_url) || window.location.href.split('#')[0];
+				window.location = to + (to.indexOf('?') < 0 ? '?' : '&') + 'note=' + Date.now(); // not from the page cache, so the message shows
 				return;
 			}
 			$body.trigger('added_to_cart', [res.fragments, res.cart_hash, $btn]);
